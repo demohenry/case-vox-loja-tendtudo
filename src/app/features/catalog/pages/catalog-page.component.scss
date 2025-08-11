@@ -1,0 +1,122 @@
+.cat-section {
+  display: flex;
+  flex-direction: column;
+  padding: 3rem;
+
+  .cat-title {
+    text-transform: uppercase;
+    margin-bottom: 3rem;
+  }
+
+  .products-wrapper {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 24px;
+
+    .card {
+      display: flex;
+      flex-direction: column;
+      overflow: hidden;
+      position: relative;
+      border-radius: 3px;
+
+      &:before {
+        content: "";
+        display: flex;
+        background: black;
+        inset: 0;
+        height: 100%;
+        position: absolute;
+        opacity: 0;
+        border-radius: 3px;
+        transition: 220ms ease-out ;
+      }
+
+      img {
+        background: #F7F7F7;
+      }
+
+      .card-title {
+        padding: 1rem 0 0.6rem 0;
+      }
+
+      .cat-tag {
+        width: fit-content;
+        border-radius: 1px;
+        padding: 0.1rem 0.6rem;
+        margin-bottom: 6px;
+        background-color: #F0F2F2;
+        text-transform: capitalize;
+      }
+
+      .price-info {
+        display: flex;
+        align-items: center;
+        margin-bottom: 5px;
+
+        .price-int {
+          transform: translateY(6px);
+          font-size: 2.6rem;
+          font-weight: 300;
+        }
+
+        .price-dec {
+          margin-left: 0.2rem;
+          font-size: 1.4rem;
+        }
+
+        .discount  {
+          padding-left: 0.5rem;
+          color: #FF6200;
+          font-weight: 200; }
+      }
+
+      .add-to-cart {
+        visibility: hidden;
+        width: 80%;
+        position: absolute;
+        top: 45%;
+        left: 10%;
+      }
+
+      &:hover {
+        &:before {
+          opacity: .5;
+        }
+
+        .add-to-cart{
+          visibility: visible;
+        }
+      }
+    }
+  }
+}
+
+@keyframes spin-once {
+  from   { transform: rotate(0deg); }
+  to     { transform: rotate(360deg); }
+}
+
+.add-to-cart .ph.ph-plus {
+  display: inline-block;
+  transition: transform 0.3s ease;
+}
+
+.add-to-cart.spinning .ph.ph-plus {
+  animation: spin-once 0.4s linear;
+}
+
+@keyframes text-bounce {
+  0%   { transform: scale(1); }
+  30%  { transform: scale(1.1); }
+  60%  { transform: scale(0.95); }
+  100% { transform: scale(1); }
+}
+
+.add-to-cart .btn-text {
+  display: inline-block;
+}
+
+.add-to-cart.spinning .btn-text {
+  animation: text-bounce 0.4s ease;
+}

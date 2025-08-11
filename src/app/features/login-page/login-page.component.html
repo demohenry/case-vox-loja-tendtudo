@@ -1,0 +1,29 @@
+<section class="auth-container">
+  <div class="auth-wrapper">
+    <h1 class="title">Acesse sua conta</h1>
+    <label class="subtitle">Faça o login para acessar sua conta</label>
+
+    <form class="auth-form" [formGroup]="form" (ngSubmit)="submit()">
+        <div>
+          <input type="text" formControlName="identity" placeholder="Seu email ou username">
+          <small class="error" *ngIf="form.controls.identity.touched && form.controls.identity.invalid">
+            Informe seu usuário ou email.
+          </small>
+        </div>
+
+        <div>
+          <input class="input-password" [type]="showPassword ? 'text' : 'password'" formControlName="password" placeholder="Senha" />
+          <button type="button" class="show-password" (click)="togglePasswordVisibility()">
+            <i class="ph" [ngClass]="showPassword ? 'ph-eye-slash' : 'ph-eye'"></i>
+          </button>
+          <small class="error" *ngIf="form.controls.password.touched && form.controls.password.invalid">
+            Mínimo de 3 caracteres.
+          </small>
+        </div>
+
+        <app-button type="submit">Entrar</app-button>
+
+      <p class="error" *ngIf="errorMsg">{{ errorMsg }}</p>
+    </form>
+  </div>
+</section>

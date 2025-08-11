@@ -1,0 +1,36 @@
+
+
+
+.custom-button {
+  cursor: pointer;
+  margin: 0.5rem;
+  border-radius: 4rem;
+  border: none;
+  width: 100%;
+  color: white;
+  background: #FF6F00;
+  padding: 0.8rem;
+
+  &:hover {
+    box-shadow: 0 0 12px rgba(255, 111, 0, 0.6);
+    filter: brightness(1.1);
+  }
+
+  &.primary {
+    width: unset;
+    background: transparent;
+    color: #FF6F00;
+    outline: 2px solid #FF6F00;
+    padding: 0.4rem;
+
+    &:hover {
+      box-shadow: 0 0 12px rgba(255, 111, 0, 0.6);
+      filter: brightness(1.1);
+    }
+  }
+
+  &.secondary {
+    background: transparent;
+    color: #FF6F00;
+  }
+}

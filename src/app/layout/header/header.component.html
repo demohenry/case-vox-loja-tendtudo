@@ -1,0 +1,21 @@
+<header class="header">
+  <a routerLink="/catalog" class="logo-main">
+    <img src="assets/logo.svg" alt="tendtudologo">
+  </a>
+
+  <div class="header-actions">
+    <div class="category-guide">
+      <app-category-nav></app-category-nav>
+    </div>
+
+    <div class="user-main">
+      <a routerLink="/account">
+        <i class="ph ph-user"></i>
+      </a>
+      <a routerLink="/cart" class="cart-link">
+        <i class="ph ph-bag"></i>
+        <span class="badge">{{ cart.totalItems$ | async }}</span>
+      </a>
+    </div>
+  </div>
+</header>

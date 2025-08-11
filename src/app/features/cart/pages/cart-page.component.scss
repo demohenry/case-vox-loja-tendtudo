@@ -1,0 +1,126 @@
+.cart {
+  display: flex;
+  justify-content: space-between;
+  color: #41414D;
+
+  .empty-cart {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    width: 100%;
+    height: 100%;
+    margin-top: 10rem;
+
+    h1{
+      font-size: 25px;
+    }
+  }
+
+  .cart-list {
+    padding: 3rem 2rem;
+
+    .cart-line {
+      display: flex;
+      margin: 2rem;
+
+      img {
+        background: #F7F7F7;
+      }
+
+      .info-line {
+          display: flex;
+          flex-direction: column;
+          justify-content: center;
+          padding-left: 2rem;
+          max-width: 27rem;
+          min-width: 20rem;
+
+        .title-wrapper {
+          display: flex;
+          justify-content: space-between;
+
+          .title-line {
+            margin-bottom: 1rem;
+            font-size: 20px;
+            max-width: 26rem;
+            line-height: 150%;
+          }
+
+          .remove-btn {
+            cursor: pointer;
+            font-size: 22px;
+            border: none;
+            background: none;
+            color: #DE3838;
+            font-weight: 700;
+
+            &:hover {
+              position: relative;
+              color: red;
+
+              &:before {
+                content: '';
+                position: absolute;
+                inset: 0;
+                top: 9px;
+                border-radius: 3px;
+                outline: 1px solid #DE3838;
+                height: 25px;
+              }
+            }
+          }
+        }
+
+        .description-line {
+            font-size: 14px;
+            font-weight: 400;
+            line-height: 150%;
+            vertical-align: middle;
+        }
+
+        .cart-footer {
+          display: flex;
+          justify-content: space-between;
+
+          select {
+            margin-top: 1rem;
+            width: 60px;
+            height: 40px;
+            padding: 5px;
+            border-radius: 12px;
+            border-color: #707070;
+            background: #F3F5F6;
+          }
+
+          .price-info {
+            display: flex;
+            align-items: center;
+            margin-bottom: 5px;
+
+            .price-int {
+              transform: translateY(6px);
+              font-size: 2.6rem;
+              font-weight: 300;
+            }
+
+            .price-dec {
+              margin-left: 0.2rem;
+              font-size: 1.4rem;
+            }
+
+            .discount  {
+              padding-left: 0.5rem;
+              color: #FF6200;
+              font-weight: 200; }
+          }
+        }
+
+      }
+    }
+  }
+
+  .order-in-cart {
+    padding: 4rem 8rem 3rem 3rem;
+  }
+}

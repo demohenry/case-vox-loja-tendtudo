@@ -1,0 +1,12 @@
+<nav class="cat-nav" *ngIf="(store.categories$ | async) as cats">
+  <input class="search-input" type="search" name="" id="" placeholder="Busque por...">
+
+  <div class="category-wrapper">
+    <a *ngFor="let c of cats"
+      routerLink="/catalog"
+      [fragment]="'cat-' + (c | slugify)"
+    >
+      {{ c }}
+    </a>
+  </div>
+</nav>

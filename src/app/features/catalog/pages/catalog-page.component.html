@@ -1,0 +1,28 @@
+
+<section *ngFor="let g of (store.groups$ | async)" class="cat-section" [attr.id]="'cat-' + (g.category | slugify)">
+  <h2 class="cat-title">{{ g.category }}</h2>
+
+  <div class="products-wrapper">
+    <div class="card" *ngFor="let p of g.products">
+      <img [src]="p.thumbnail || p.images?.[0]" [alt]="p.title" />
+      <label class="card-title">{{ p.title }}</label>
+      <div class="cat-tag">
+        <span>{{g.category}}</span>
+      </div>
+      <div class="price-info">
+        <ng-container *ngIf="getPriceParts(p.price) as parts">
+          <span>R$</span>
+          <label class="price-int">{{ parts.int }}</label>
+          <label class="price-dec">{{ parts.decDot }}</label>
+        </ng-container>
+        <p class="discount" *ngIf="p.discountPercentage as disc">
+          {{disc}}% OFF
+        </p>
+      </div>
+      <app-button class="add-to-cart" (click)="addToCart(p, $event)">
+        <i class="ph ph-plus"></i>
+        <span class="btn-text">Adicionar ao carrinho</span>
+      </app-button>
+    </div>
+  </div>
+</section>

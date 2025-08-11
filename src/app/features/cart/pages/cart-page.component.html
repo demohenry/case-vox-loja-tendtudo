@@ -1,0 +1,52 @@
+<section class="cart" *ngIf="cartView$ | async as cart">
+  <ng-container *ngIf="cart.totalItems === 0">
+    <div class="empty-cart">
+      <h1>Seu carrinho está vazio</h1>
+
+      <app-button (click)="backToCatalog()" variant="secondary">
+        Voltar para o catálogo
+      </app-button>
+    </div>
+  </ng-container>
+
+
+  <div class="cart-list" #cartFilled>
+    <div class="cart-line" *ngFor="let l of cart.items">
+      <img [src]="l.image" [alt]="l.title" />
+      <div class="info-line">
+        <div class="title-wrapper">
+          <span class="title-line">{{ l.title }}</span>
+          <button class="remove-btn" (click)="removeLine(l.productId)">
+            <i class="ph ph-trash"></i>
+          </button>
+        </div>
+        <span class="description-line">
+          {{l.description}}
+        </span>
+        <div class="cart-footer">
+           <select [ngModel]="l.quantity" (ngModelChange)="onQuantityChange(l.productId, $event)">
+            <option *ngFor="let qty of l.options" [ngValue]="qty">{{ qty }}</option>
+          </select>
+
+          <div class="price-info">
+            <ng-container *ngIf="getPriceParts(l.price * l.quantity) as parts">
+              <span>R$</span>
+              <label class="price-int">{{ parts.int }}</label>
+              <label class="price-dec">{{ parts.decDot  }}</label>
+            </ng-container>
+
+            <p class="discount" *ngIf="l.discountPercentage as disc">
+              {{disc}}% OFF
+            </p>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+  <app-order-summary class="order-in-cart"
+    *ngIf="cart.totalItems > 0"
+    [totalAmount]="cart.totalAmount"
+    [totalItems]="cart.totalItems">
+  </app-order-summary>
+</section>

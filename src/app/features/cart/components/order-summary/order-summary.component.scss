@@ -1,0 +1,79 @@
+.order-summary {
+  background: #F7F7F7;
+  border-radius: 4px;
+  padding: 1.4rem;
+
+  h2 {
+    font-size: 20px;
+    padding: 1rem 0;
+  }
+
+  .info-table {
+    width: 100%;
+
+    .result {
+      text-align: end;
+
+      &.no-cost{
+        text-decoration: line-through;
+      }
+    }
+
+    .free-shipping {
+      color: green;
+    }
+  }
+
+  .hr-main {
+    content: "";
+    position: relative;
+    width: 100%;
+    border: 1px solid #DCE2E5;
+    margin: 1rem 0 0.3rem 0;
+  }
+
+  .total {
+    display: flex;
+    justify-content: space-between;
+    padding: 0 0.2rem;
+  }
+
+  .coupon-container {
+    margin-top: 1rem;
+
+    h1 {
+      margin-bottom: 0.7rem;
+    }
+
+    .coupon-actions {
+
+      .coupon-alert {
+        display: flex;
+        font-size: 12px;
+        color: #DE3838;
+        height: 0;
+        transform: translateY(-4px);
+      }
+
+      #coupon-input {
+        border: 1px solid;
+        padding: 0.5rem;
+
+        &:focus-visible {
+          outline: none;
+          border-color: #FF6F00;
+        }
+      }
+
+      .applied {
+        display: flex;
+        gap: 5px;
+        padding: 1rem 0;
+      }
+    }
+  }
+
+  .main-actions {
+    margin-top: 1rem;
+  }
+}

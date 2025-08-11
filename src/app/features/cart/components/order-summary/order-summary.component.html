@@ -1,0 +1,46 @@
+<section class="order-summary">
+  <h2>RESUMO DO PEDIDO</h2>
+
+  <table class="info-table">
+      <tr><td>Subtotal de produtos</td><td class="result">R$ {{ totalAmount | number: '1.2-2'}}</td></tr>
+      <tr><td>Entrega</td><td class="result" [ngClass]="shippingCost == 0 ? 'no-cost' : ''">R${{ shippingCost | number: '1.2-2' }}</td></tr>
+      <tr *ngIf="discountAmount > 0">
+        <td>Desconto Cupom</td>
+        <td class="result">-R${{ discountAmount | number: '1.2-2' }}</td>
+      </tr>
+      <tr *ngIf="totalAmount > freeShippingMin">
+        <td class="free-shipping">Frete gratís valor mínimo</td>
+        <td class="result free-shipping">-R${{ baseShipping | number: '1.2-2' }}</td>
+      </tr>
+  </table>
+  <div class="hr-main"></div>
+  <div class="total">
+    <strong>Total</strong>
+    <strong>R$ {{ grandTotal | number: '1.2-2' }}</strong>
+  </div>
+
+  <div class="coupon-container">
+    <h1>CUPOM DE DESCONTO</h1>
+    <div class="coupon-actions">
+      <div>
+        <input id="coupon-input" type="search" [(ngModel)]="cuponCode" placeholder="FRETEGRATIS">
+        <app-button (click)="applyCoupon()" variant="primary">Adicionar</app-button>
+      </div>
+      <small *ngIf="couponError" class="coupon-alert">{{ couponError }}</small>
+      <div class="applied" *ngIf="applied.length">
+        <app-coupon-tag *ngFor="let code of applied; let i = index"
+          [coupon]="code"
+          (remove)="removeCoupon(i)">
+        </app-coupon-tag>
+      </div>
+    </div>
+  </div>
+
+  <div class="main-actions">
+    <app-button (click)="onContinueToPay()">continuar pagamento</app-button>
+    <app-button variant="secondary">
+      <i class="ph ph-arrow-left"></i>
+      Escolher mais produtos
+    </app-button>
+  </div>
+</section>
