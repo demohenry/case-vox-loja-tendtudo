@@ -1,0 +1,24 @@
+.personal-panel {
+  h2 {
+    font-size: 25px;
+    margin-bottom: 1rem;
+  }
+
+  .main-data {
+    display: flex;
+    flex-direction: column;
+    gap: .4rem;
+
+    .avatar {
+      width: 5rem;
+      position: relative;
+      top: 0;
+
+      &:hover {
+        cursor: pointer;
+        outline: 2px solid;
+        border-radius: 4px;
+      }
+    }
+  }
+}

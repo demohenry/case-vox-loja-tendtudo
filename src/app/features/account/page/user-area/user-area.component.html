@@ -1,11 +1,26 @@
-<div class="user-area-container">
+<div class="user-area-container" *ngIf="user$ | async as user">
   <aside>
-    Olá Usuário
+    <div>
+      <span>Olá,</span>
+      <h1>{{ user.firstName }}!</h1>
+    </div>
+
+    <nav class="options">
+      <a class="option"
+         routerLink="profile"
+         routerLinkActive="active"
+         [routerLinkActiveOptions]="{ exact: true }"
+         aria-current="page">
+        Dados pessoais
+      </a>
+      <a class="option">Endereços</a>
+      <a class="option">Pedidos</a>
+    </nav>
 
     <button (click)="onLogout()">sair</button>
   </aside>
 
   <div class="main-opened">
-
+    <router-outlet></router-outlet>
   </div>
 </div>

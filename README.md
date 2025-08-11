@@ -46,7 +46,13 @@ O projeto estará disponível em:
 
 ## Ponderações:
 
-- Poderia ter melhorado o fluxo de compra até o final, junto a area do usuário com diversas abas
-- Testes Unitários, gostaria muito de ter realizado testes unitários mais profundos tendo o funcionamento testado por todas as vias
-- Teria realizado um `toast` para trazer feedbacks visuais mais completos para todo e qualquer fluxo
-- Mínimo design-system integrado ao menos com cores primarias, secundarias, danger, warning armazenádas em variáveis na root para acessar globalmente.
+- Responsividade para as principais viewports mais utilizadas até a resolução de dispositivos moveis;
+- Componente de paginação e seu funcionamento.
+- Detalhes do pedido;
+- footer da TendTudo;
+- Fazer funcionar o campo de busca de produto com rxjs utilizando debounce;
+- Poderia ter melhorado o fluxo de compra até o final, junto a area do usuário com diversas abas (pedidos, dados pessoais, endereços...);
+- Poderia ter realizado o fluxo de cadastro de novo usuário e armazena-lo em sessionStore para fluxo de compra até finalização.
+- Testes Unitários, gostaria muito de ter realizado testes unitários mais profundos tendo o funcionamento testado por todas as vias;
+- Teria realizado um `toast` para trazer feedbacks visuais mais completos para todo e qualquer fluxo;
+- Mínimo design-system integrado ao menos com cores primarias, secundarias, danger, warning armazenádas em variáveis na root para acessar globalmente;

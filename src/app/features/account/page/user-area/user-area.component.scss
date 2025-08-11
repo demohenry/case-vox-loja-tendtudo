@@ -1,0 +1,35 @@
+.user-area-container {
+  display: flex;
+  padding: 5rem 3rem;
+
+  aside {
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+    height: 100%;
+    width: 15rem;
+
+    .options {
+      gap: 0.6rem;
+      display: flex;
+      flex-direction: column;
+
+
+      .option {
+        cursor: pointer;
+
+        &.active,
+        :active {
+          font-weight: bold;
+          color: #41414D;
+        }
+      }
+    }
+  }
+
+  .main-opened{
+    padding-left: 12rem;
+    justify-self: center;
+    align-self: center;
+  }
+}

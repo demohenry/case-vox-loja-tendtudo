@@ -1,0 +1,10 @@
+<section *ngIf="user$ | async as user" class="personal-panel">
+  <h2>Dados pessoais</h2>
+  <div class="main-data">
+    <img class="avatar" src='{{user.image}}' alt="" srcset="">
+
+    <p><strong>Nome:</strong> {{ user.firstName }} {{ user.lastName }}</p>
+    <p><strong>Email:</strong> {{ user.email }}</p>
+    <p><strong>Username:</strong> {{ user.username }}</p>
+  </div>
+</section>
