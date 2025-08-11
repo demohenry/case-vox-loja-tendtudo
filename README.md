@@ -45,3 +45,8 @@ O projeto estará disponível em:
 
 
 ## Ponderações:
+
+- Poderia ter melhorado o fluxo de compra até o final, junto a area do usuário com diversas abas
+- Testes Unitários, gostaria muito de ter realizado testes unitários mais profundos tendo o funcionamento testado por todas as vias
+- Teria realizado um `toast` para trazer feedbacks visuais mais completos para todo e qualquer fluxo
+- Mínimo design-system integrado ao menos com cores primarias, secundarias, danger, warning armazenádas em variáveis na root para acessar globalmente.
