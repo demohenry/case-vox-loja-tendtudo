@@ -21,13 +21,14 @@ Possui fluxo de autenticação, gerenciamento de carrinho, aplicação de cupons
 
 ### Clonar o repositório
 ```bash
-git clone https://gitlab.com/SEU_USUARIO/loja-tendtudo.git
+git clone https://gitlab.com/demohenry/loja-tendtudo.git
 cd loja-tendtudo
+```
 
 **Instale as dependências:**
 
    ```bash
-   npm install
+   npm serve
    ```
 
 **Execute o projeto:**
@@ -41,3 +42,6 @@ O projeto estará disponível em:
    ```bash
    http://localhost:4200
    ```
+
+
+## Ponderações:
