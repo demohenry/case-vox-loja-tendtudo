@@ -1,59 +1,43 @@
-# LojaTendtudo
+# Loja TendTudo
 
-This project was generated using [Angular CLI](https://github.com/angular/angular-cli) version 19.2.11.
+Aplicação de e-commerce desenvolvida em Angular, com integração à API DummyJSON para simulação de dados de produtos e usuários.  
+Possui fluxo de autenticação, gerenciamento de carrinho, aplicação de cupons de desconto e checkout protegido por autenticação.
 
-## Development server
+---
 
-To start a local development server, run:
+## Tecnologias Utilizadas
+- **Angular** 17+
+- **RxJS**
+- **TypeScript**
+- **SCSS**
+- **Phosphoricons**
+- **DummyJSON API** (mock de dados)
+- **SessionStorage** para persistência simples de dados
+- **Git** para versionamento
 
+---
+
+## Instalação e Execução
+
+### Clonar o repositório
 ```bash
-ng serve
-```
+git clone https://gitlab.com/SEU_USUARIO/loja-tendtudo.git
+cd loja-tendtudo
 
-Once the server is running, open your browser and navigate to `http://localhost:4200/`. The application will automatically reload whenever you modify any of the source files.
+**Instale as dependências:**
 
-## Code scaffolding
+   ```bash
+   npm install
+   ```
 
-Angular CLI includes powerful code scaffolding tools. To generate a new component, run:
+**Execute o projeto:**
 
-```bash
-ng generate component component-name
-```
+   ```bash
+   npm serve
+   ```
 
-For a complete list of available schematics (such as `components`, `directives`, or `pipes`), run:
+O projeto estará disponível em:
 
-```bash
-ng generate --help
-```
-
-## Building
-
-To build the project run:
-
-```bash
-ng build
-```
-
-This will compile your project and store the build artifacts in the `dist/` directory. By default, the production build optimizes your application for performance and speed.
-
-## Running unit tests
-
-To execute unit tests with the [Karma](https://karma-runner.github.io) test runner, use the following command:
-
-```bash
-ng test
-```
-
-## Running end-to-end tests
-
-For end-to-end (e2e) testing, run:
-
-```bash
-ng e2e
-```
-
-Angular CLI does not come with an end-to-end testing framework by default. You can choose one that suits your needs.
-
-## Additional Resources
-
-For more information on using the Angular CLI, including detailed command references, visit the [Angular CLI Overview and Command Reference](https://angular.dev/tools/cli) page.
+   ```bash
+   http://localhost:4200
+   ```
