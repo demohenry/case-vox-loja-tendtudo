@@ -13,7 +13,12 @@
          aria-current="page">
         Dados pessoais
       </a>
-      <a class="option">Endereços</a>
+      <a class="option"
+        routerLink="adresses"
+        routerLinkActive="active"
+        [routerLinkActiveOptions]="{ exact: true }">
+        Endereços
+      </a>
       <a class="option">Pedidos</a>
     </nav>
 
