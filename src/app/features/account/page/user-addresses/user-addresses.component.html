@@ -1,0 +1,10 @@
+<div *ngIf="user$ | async as user">
+  <h3>Endereços</h3>
+
+  <ng-container *ngIf="user.address as a">
+    <p><strong>Rua:</strong> <input type="text" [value]=" a.address "></p>
+    <p><strong>Cidade:</strong> {{ a.city }}</p>
+    <p><strong>Estado:</strong> {{ a.state }}</p>
+    <p><strong>CEP:</strong> {{ a.postalCode}}</p>
+  </ng-container>
+</div>
