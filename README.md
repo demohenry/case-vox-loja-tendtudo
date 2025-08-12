@@ -21,7 +21,7 @@ Possui fluxo de autenticação, gerenciamento de carrinho, aplicação de cupons
 
 ### Clonar o repositório
 ```bash
-git clone https://gitlab.com/demohenry/loja-tendtudo.git
+git clone https://github.com/demohenry/loja-tendtudo.git
 cd loja-tendtudo
 ```
 
